@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="la">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Augustini Confessiones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Confessiones</h1>
+            <p class="subtitle">Sancti Aurelii Augustini</p>
+            <p class="quote">Fecisti nos ad te et inquietum est cor nostrum, donec requiescat in te</p>
+        </header>
+
+        <nav class="controls">
+            <div class="control-group">
+                <label for="book-select">Liber:</label>
+                <select id="book-select">
+                    <option value="1">I</option>
+                    <option value="2" disabled>II</option>
+                    <option value="3" disabled>III</option>
+                    <option value="4" disabled>IV</option>
+                    <option value="5" disabled>V</option>
+                    <option value="6" disabled>VI</option>
+                    <option value="7" disabled>VII</option>
+                    <option value="8" disabled>VIII</option>
+                    <option value="9" disabled>IX</option>
+                    <option value="10" disabled>X</option>
+                    <option value="11" disabled>XI</option>
+                    <option value="12" disabled>XII</option>
+                    <option value="13" disabled>XIII</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="translation-select">Translation:</label>
+                <select id="translation-select">
+                    <option value="none">Latin only</option>
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="de">Deutsch</option>
+                    <option value="fr">Français</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="layout-select">Layout:</label>
+                <select id="layout-select">
+                    <option value="side-by-side">Side by side</option>
+                    <option value="interlinear">Interlinear</option>
+                    <option value="translation-only">Translation only</option>
+                </select>
+            </div>
+        </nav>
+
+        <main id="content">
+            <div class="loading">Loading...</div>
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="book1-data.js"></script>
+    <script src="book1-chapters-7-20.js"></script>
+    <script src="book1-all-sentences.js"></script>
+    <script src="translations-en.js"></script>
+    <script src="translations-en-7-20.js"></script>
+    <script src="translations-es.js"></script>
+    <script src="translations-es-7-20.js"></script>
+    <script src="translations-de.js"></script>
+    <script src="translations-de-7-20.js"></script>
+    <script src="translations-fr.js"></script>
+    <script src="translations-fr-7-20.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
